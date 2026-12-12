@@ -86,7 +86,7 @@ fun IngredientMatchScreen(
     }
 
     fun addFromInput() {
-        val parts = inputText.split("[,，、\s]+".toRegex())
+        val parts = inputText.split("[,，、\\s]+".toRegex())
             .map { it.trim() }
             .filter { it.isNotEmpty() }
         parts.forEach { item ->
